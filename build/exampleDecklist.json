@@ -1,0 +1,194 @@
+{
+  "SaveName": "",
+  "GameMode": "",
+  "Date": "",
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "Rules": "",
+  "XmlUI": "",
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "ObjectStates": [
+    {
+      "Name": "Deck",
+      "Transform": {
+        "posX": 0,
+        "posY": 1.0,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 180,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "exampleDecklist",
+      "DeckIDs": [
+        100,
+        200,
+        300
+      ],
+      "CustomDeck": {
+        "1": {
+          "FaceURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/era1-4.png",
+          "BackURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/back.jpg",
+          "NumWidth": 1,
+          "NumHeight": 1,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        },
+        "2": {
+          "FaceURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/era1-7.png",
+          "BackURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/back.jpg",
+          "NumWidth": 1,
+          "NumHeight": 1,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        },
+        "3": {
+          "FaceURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/era1-9.png",
+          "BackURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/back.jpg",
+          "NumWidth": 1,
+          "NumHeight": 1,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "ColorDiffuse": {
+        "r": 0.713,
+        "g": 0.713,
+        "b": 0.713
+      },
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "Hands": false,
+      "HideWhenFaceDown": true,
+      "GUID": "deck01",
+      "ContainedObjects": [
+        {
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.0,
+            "posZ": 0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 180,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          },
+          "Nickname": "era1-4",
+          "CardID": 100,
+          "CustomDeck": {
+            "1": {
+              "FaceURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/era1-4.png",
+              "BackURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "ColorDiffuse": {
+            "r": 0.713,
+            "g": 0.713,
+            "b": 0.713
+          },
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "Hands": true,
+          "HideWhenFaceDown": true,
+          "GUID": "000064"
+        },
+        {
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.0,
+            "posZ": 0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 180,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          },
+          "Nickname": "era1-7",
+          "CardID": 200,
+          "CustomDeck": {
+            "2": {
+              "FaceURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/era1-7.png",
+              "BackURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "ColorDiffuse": {
+            "r": 0.713,
+            "g": 0.713,
+            "b": 0.713
+          },
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "Hands": true,
+          "HideWhenFaceDown": true,
+          "GUID": "0000c8"
+        },
+        {
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.0,
+            "posZ": 0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 180,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          },
+          "Nickname": "era1-9",
+          "CardID": 300,
+          "CustomDeck": {
+            "3": {
+              "FaceURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/era1-9.png",
+              "BackURL": "file:///C:/Users/chris/OneDrive/Desktop/repos/OperaGame/deckconvertor/images/creatives/era1/back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "ColorDiffuse": {
+            "r": 0.713,
+            "g": 0.713,
+            "b": 0.713
+          },
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "Hands": true,
+          "HideWhenFaceDown": true,
+          "GUID": "00012c"
+        }
+      ]
+    }
+  ],
+  "TabStates": {},
+  "VersionNumber": ""
+}

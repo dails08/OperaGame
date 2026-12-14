@@ -1,0 +1,93 @@
+
+LINK=C:\Users\chris\OneDrive\Desktop\repos\OperaGame\data\creatives.xlsx
+
+
+
+[eraOneCardBack] = 1, C:\Users\chris\OneDrive\Desktop\repos\OperaGame\inputImages\cardBack2-red.jpg,0,0,100%,100%,0,P
+[eraTwoCardBack] = 2 , C:\Users\chris\OneDrive\Desktop\repos\OperaGame\inputImages\cardBack2-green.jpg,0,0,100%,100%,0,P
+[eraThreeCardBack] = 3 , C:\Users\chris\OneDrive\Desktop\repos\OperaGame\inputImages\cardBack2-blue.jpg,0,0,100%,100%,0,P
+SAVE = [eraOneCardBack],"images/creatives/era1/back.png"
+SAVE = [eraTwoCardBack],"images/creatives/era2/back.png"
+SAVE = [eraThreeCardBack],"images/creatives/era3/back.png"
+RANGE = 3
+
+[all] = "1-{ (NUMBER) }"
+[eraOne] = LABELRANGE([period],  "L18")
+[eraTwo] = LABELRANGE([period],  "E19")
+[eraThree] = LABELRANGE([period],  "L19")
+
+;DUPLEX = [eraOne], [eraOneCardBack]
+;DUPLEX = [eraTwo], [eraTwoCardBack]
+;DUPLEX = [eraThree], [eraThreeCardBack]
+DECK = [eraOne], "eraOneDeck", #FF0000, 33%
+DECK = [eraTwo], "eraTwoDeck", #00FF00, 33%
+DECK = [eraThree], "eraThreeDeck", #0000FF, 33%
+
+<FRAME_NUMBER>=42%,96%,12%,3%
+<FRAME_NAME>=0%,6%,100%,12%
+<FRAME_NAME_2>=2%,8%,96%,8%
+<FRAME_TYPE>=0%,14%,100%,6%
+<FRAME_SUBTYPE>=34%,19%,33%,6%
+<FRAME_PERIOD>=36%,25%,33%,6%
+<FRAME_SKILL>=0%,0%,100%,6%
+<FRAME_EFFECTTEXT>=0%,30%,100%,12%
+<FRAME_EFFECTTEXT_2>=2%,32%,96%,8%
+<FRAME_DESIGN_NOTE>=0%,42%,100%,12%
+<FRAME_DESIGN_NOTE_2>=2%,44%,96%,8%
+<FRAME_HISTORICAL_NOTE>=0%,54%,100%,12%
+<FRAME_HISTORICAL_NOTE_2>=2%,56%,96%,8%
+<FRAME_MAGGIE'S_NOTES>=0%,66%,100%,12%
+<FRAME_MAGGIE'S_NOTES_2>=2%,68%,96%,8%
+<FRAME_FLAVORTEXT>=0%,78%,100%,6%
+<FRAME_IMAGEFILENAME>=0%,84%,100%,12%
+<FRAME_IMAGEFILENAME_2>=2%,86%,96%,8%
+FONT=Arial,24,F,#000000,#FFFFFF
+;Field: NUMBER
+TEXT=[all],[NUMBER],<FRAME_NUMBER>
+RECTANGLE=[all],<FRAME_NAME>,#FFFFFF
+FONT=Arial,12,F,#000000,#FFFFFF
+;Field: NAME
+TEXT=[all],[NAME],<FRAME_NAME_2>,CENTER,WWTOP
+FONT=Arial,24,F,#000000,#FFFFFF
+;Field: TYPE
+TEXT=[all],[TYPE],<FRAME_TYPE>
+FONT=Arial,24,F,#000000,#FFFFFF
+;Field: SUBTYPE
+TEXT=[all],[SUBTYPE],<FRAME_SUBTYPE>
+FONT=Arial,24,F,#000000,#FFFFFF
+;Field: PERIOD
+TEXT=[all],[PERIOD],<FRAME_PERIOD>
+FONT=Arial,24,F,#000000,#FFFFFF
+;Field: SKILL
+TEXT=[all],[SKILL],<FRAME_SKILL>
+RECTANGLE=[all],<FRAME_EFFECTTEXT>,#FFFFFF
+FONT=Arial,12,F,#000000,#FFFFFF
+;Field: EFFECTTEXT
+TEXT=[all],[EFFECTTEXT],<FRAME_EFFECTTEXT_2>,LEFT,WWTOP
+RECTANGLE=[all],<FRAME_DESIGN_NOTE>,#FFFFFF
+FONT=Arial,12,F,#000000,#FFFFFF
+;Field: DESIGN NOTE
+TEXT=[all],[DESIGN NOTE],<FRAME_DESIGN_NOTE_2>,LEFT,WWTOP
+RECTANGLE=[all],<FRAME_HISTORICAL_NOTE>,#FFFFFF
+FONT=Arial,12,F,#000000,#FFFFFF
+;Field: HISTORICAL NOTE
+TEXT=[all],[HISTORICAL NOTE],<FRAME_HISTORICAL_NOTE_2>,LEFT,WWTOP
+RECTANGLE=[all],<FRAME_MAGGIE'S_NOTES>,#FFFFFF
+FONT=Arial,12,F,#000000,#FFFFFF
+;Field: MAGGIE'S NOTES
+TEXT=[all],[MAGGIE'S NOTES],<FRAME_MAGGIE'S_NOTES_2>,LEFT,WWTOP
+FONT=Wingdings,32,,#FF0000
+IF = [egoLeft] = 1
+    TEXT=,"ç",0%,{29929/350}%,{10802/467}%,{10009/700}%
+ENDIF
+IF = [egoRight] = 1
+    TEXT=,"è",{35304/467}%,{59727/700}%,{10802/467}%,{10009/700}%
+ENDIF
+
+;DISPLAY = "era1.png",,,10,[eraOne]
+SAVE = [eraOne], "images/creatives/era1/era1-{§}.png"
+SAVE = [eraTwo], "images/creatives/era2/era2-{§}.png"
+SAVE = [eraThree], "images/creatives/era3/era3-{§}.png"
+
+;DISPLAY = "era2.png",,,10,[eraTwo]
+;DISPLAY = "era3.png",,,10,[eraThree]
