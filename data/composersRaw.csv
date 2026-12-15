@@ -1,0 +1,192 @@
+rank,name,country,birth_year,death_year,middle_year,period,operas,url
+1,Giuseppe Verdi,Italy,1813,1901,1857,L19,28,https://www.opera-arias.com/verdi/
+2,Wolfgang Amadeus Mozart,Austria,1756,1791,1773.5,L18,23,https://www.opera-arias.com/mozart/
+3,Georg Handel,Germany/England,1685,1759,1722,early,29,https://www.opera-arias.com/handel/
+4,Giaochino Rossini,Italy,1792,1868,1830,E19,28,https://www.opera-arias.com/rossini/
+5,Gaetano Donizetti,Italy,1797,1848,1822.5,E19,26,https://www.opera-arias.com/donizetti/
+6,Giacomo Antonio Puccini,Italy,1858,1923,1890.5,L19,12,https://www.opera-arias.com/puccini/
+7,Richard Wagner,Germany,1813,1883,1848,E19,13,https://www.opera-arias.com/wagner/
+8,Vincenzo Bellini,Italy,1801,1835,1818,E19,9,https://www.opera-arias.com/bellini/
+9,Arthur Sullivan,England,1842,1900,1871,L19,13,https://www.opera-arias.com/sullivan/
+10,Jules Massenet,France,1842,1912,1877,L19,12,https://www.opera-arias.com/massenet/
+11,Charles Gounod,France,1818,1893,1855.5,L19,7,https://www.opera-arias.com/gounod/
+12,Claudio Monteverdi,Italy,1567,1643,1605,early,6,https://www.opera-arias.com/monteverdi/
+13,Johann Strauss jr,Austria,1825,1899,1862,L19,7,https://www.opera-arias.com/strauss-jr-j/
+14,Georges Bizet,France,1838,1875,1856.5,L19,4,https://www.opera-arias.com/bizet/
+15,Henry Purcell,England,1659,1695,1677,early,2,https://www.opera-arias.com/purcell/
+16,Christof von Gluck,Germany,1714,1787,1750.5,L18,5,https://www.opera-arias.com/gluck/
+17,Carl Maria von Weber,Germany,1786,1826,1806,E19,4,https://www.opera-arias.com/weber/
+18,Emmerich Kalman,Hungary/Usa,1882,1953,1917.5,late,4,https://www.opera-arias.com/kalman/
+19,Franz Léhar,Slovakia,1870,1948,1909,late,8,https://www.opera-arias.com/léhar/
+20,Richard Strauss,Germany,1864,1949,1906.5,late,10,https://www.opera-arias.com/strauss-r/
+21,Kurt Weill,Germany,1900,1950,1925,late,6,https://www.opera-arias.com/weill/
+22,Hector Berlioz,France,1803,1869,1836,E19,6,https://www.opera-arias.com/berlioz/
+23,Benjamin Britten,England,1913,1976,1944.5,late,3,https://www.opera-arias.com/britten/
+24,Umberto Giordano,Italy,1867,1948,1907.5,late,4,https://www.opera-arias.com/giordano/
+25,Jacques Offenbach,Germany/France,1819,1880,1849.5,E19,5,https://www.opera-arias.com/offenbach/
+26,Ruggero Leoncavallo,Italy,1857,1919,1888,L19,4,https://www.opera-arias.com/leoncavallo/
+27,Johann Sebastian Bach,Germany,1685,1750,1717.5,early,4,https://www.opera-arias.com/bach/
+28,Antonio Vivaldi,Italy,1678,1741,1709.5,early,10,https://www.opera-arias.com/vivaldi/
+29,Giacomo Meyerbeer,Germany,1791,1864,1827.5,E19,7,https://www.opera-arias.com/meyerbeer/
+30,Pietro Mascagni,Italy,1863,1945,1904,late,7,https://www.opera-arias.com/mascagni/
+31,Ambroise Thomas,France,1811,1896,1853.5,L19,2,https://www.opera-arias.com/thomas/
+32,Francesco Cilea,Italy,1866,1950,1908,late,2,https://www.opera-arias.com/cilea/
+33,Leo Delibes,France,1836,1891,1863.5,L19,1,https://www.opera-arias.com/delibes/
+34,Amilcare Ponchielli,Italy,1834,1886,1860,L19,2,https://www.opera-arias.com/ponchielli/
+35,Engelbert Humperdinck,Germany,1854,1921,1887.5,L19,2,https://www.opera-arias.com/humperdinck/
+36,Gian Menotti,Italy/Usa,1911,2007,1959,late,5,https://www.opera-arias.com/menotti/
+37,Peter Ilyich Tchaikovsky,Russia,1840,1893,1866.5,L19,2,https://www.opera-arias.com/tchaikovsky/
+38,George Gershwin,Usa,1898,1937,1917.5,late,1,https://www.opera-arias.com/gershwin/
+39,Gustav Albert Lortzing,Germany,1801,1851,1826,E19,5,https://www.opera-arias.com/lortzing/
+40,Igor Stravinsky,Russia,1882,1971,1926.5,late,4,https://www.opera-arias.com/stravinsky/
+41,Ludwig van Beethoven,Germany,1770,1827,1798.5,L18,2,https://www.opera-arias.com/beethoven/
+42,John Coolidge Adams,Usa,1947,-,#VALUE!,#VALUE!,1,https://www.opera-arias.com/adams/
+43,Joseph Haydn,Austria,1732,1809,1770.5,L18,6,https://www.opera-arias.com/haydn/
+44,Felix Mendelssohn,Germany,1809,1847,1828,E19,3,https://www.opera-arias.com/mendelssohn/
+45,Luigi Cherubini,Italy,1760,1842,1801,E19,3,https://www.opera-arias.com/cherubini/
+46,Domenico Cimarosa,Italy,1749,1801,1775,L18,2,https://www.opera-arias.com/cimarosa/
+47,Arrigo Boito,Italy,1842,1918,1880,L19,1,https://www.opera-arias.com/boito/
+48,Camille Saint-Saëns,France,1835,1921,1878,L19,2,https://www.opera-arias.com/saint-saëns/
+49,Friedrich von Flotow,Germany,1812,1883,1847.5,E19,2,https://www.opera-arias.com/flotow/
+50,Ralph Benatzky,Czech,1884,1957,1920.5,late,1,https://www.opera-arias.com/benatzky/
+51,Oscar Strauss,Austria,1870,1954,1912,late,3,https://www.opera-arias.com/strauss-o/
+52,Jacques Halevy,France,1799,1862,1830.5,E19,1,https://www.opera-arias.com/halevy/
+53,Daniel Auber,France,1782,1871,1826.5,E19,4,https://www.opera-arias.com/auber/
+54,Samuel Barber,Usa,1910,1981,1945.5,late,2,https://www.opera-arias.com/barber/
+55,Paul Abraham,Hungary,1892,1960,1926,late,1,https://www.opera-arias.com/abraham/
+56,Giovanni Pergolesi,Italy,1710,1736,1723,early,1,https://www.opera-arias.com/pergolesi/
+57,Alban Berg,Austria,1885,1935,1910,late,1,https://www.opera-arias.com/berg/
+58,Bedrich Smetana,Czech,1824,1884,1854,L19,1,https://www.opera-arias.com/smetana/
+59,Michael Tippett,England,1905,1998,1951.5,late,2,https://www.opera-arias.com/tippett/
+60,Gasparo Spontini,Italy,1774,1851,1812.5,E19,1,https://www.opera-arias.com/spontini/
+61,Sergei Prokoviev,Russia,1891,1953,1922,late,2,https://www.opera-arias.com/prokoviev/
+62,Douglas Stuart Moore,Usa,1893,1969,1931,late,1,https://www.opera-arias.com/moore/
+63,Mark Adamo,Usa,1962,-,#VALUE!,#VALUE!,0,https://www.opera-arias.com/adamo/
+64,Edward Elgar,England,1857,1934,1895.5,L19,1,https://www.opera-arias.com/elgar/
+65,Otto Nicolai,Germany,1810,1849,1829.5,E19,1,https://www.opera-arias.com/nicolai/
+66,Alexander Borodin,Russia,1833,1887,1860,L19,1,https://www.opera-arias.com/borodin/
+67,Adolphe Adam,France,1803,1856,1829.5,E19,3,https://www.opera-arias.com/adam/
+68,Nikolai Rimsky-Korsakov,Russia,1844,1908,1876,L19,6,https://www.opera-arias.com/rimsky-korsakov/
+69,Nico Dostal,Austria,1895,1981,1938,late,2,https://www.opera-arias.com/dostal/
+70,Leonard Bernstein,Usa,1918,1990,1954,late,3,https://www.opera-arias.com/bernstein/
+71,Aaron Copland,Usa,1900,1990,1945,late,1,https://www.opera-arias.com/copland/
+72,Francois Boieldieu,France,1775,1834,1804.5,E19,1,https://www.opera-arias.com/boieldieu/
+73,Jean Rousseau,Switzerland,1712,1778,1745,early,1,https://www.opera-arias.com/rousseau/
+74,Robert Stolz,Austria,1882,1975,1928.5,late,3,https://www.opera-arias.com/stolz/
+75,Alfredo Catalani,Italy,1854,1893,1873.5,L19,2,https://www.opera-arias.com/catalani/
+76,Carlisle Floyd,Usa,1926,-,#VALUE!,#VALUE!,1,https://www.opera-arias.com/floyd/
+77,Francis Poulenc,France,1899,1963,1931,late,1,https://www.opera-arias.com/poulenc/
+78,Federico Moreno Torroba,Spain,1891,1982,1936.5,late,1,https://www.opera-arias.com/moreno-torroba/
+79,Francesco Cavalli,Italy,1602,1676,1639,early,2,https://www.opera-arias.com/cavalli/
+80,Franco Alfano,Italy,1875,1954,1914.5,late,1,https://www.opera-arias.com/alfano/
+81,Erich Korngold,Czech Republic,1897,1957,1927,late,1,https://www.opera-arias.com/korngold/
+82,Modest Mussorgsky,Russia,1839,1881,1860,L19,3,https://www.opera-arias.com/mussorgsky/
+83,Maurice Ravel,France,1875,1937,1906,late,2,https://www.opera-arias.com/ravel/
+84,Wilhelm Kienzl,Austria,1857,1941,1899,L19,1,https://www.opera-arias.com/kienzl/
+85,Aribert Reimann,Germany,1936,-,#VALUE!,#VALUE!,1,https://www.opera-arias.com/reimann/
+86,Giuseppe Mercadante,Italy,1795,1870,1832.5,E19,2,https://www.opera-arias.com/mercadante/
+87,Jean Rameau,France,1683,1764,1723.5,early,1,https://www.opera-arias.com/rameau/
+88,Charles Lecocq,France,1832,1918,1875,L19,1,https://www.opera-arias.com/lecocq/
+89,Leo Fall,Austria,1873,1925,1899,L19,3,https://www.opera-arias.com/fall/
+90,Edouard Lalo,France,1823,1892,1857.5,L19,1,https://www.opera-arias.com/lalo/
+91,John Galliard,Germany,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/galliard/
+92,Ferruccio Busoni,Italy,1866,1924,1895,L19,1,https://www.opera-arias.com/busoni/
+93,Giovanni Paisello,Italy,1741,1816,1778.5,L18,1,https://www.opera-arias.com/paisello/
+94,Michael von Glinka,Russia,1804,1857,1830.5,E19,3,https://www.opera-arias.com/glinka/
+95,Pablo Sorozabal,Spain,1897,1988,1942.5,late,2,https://www.opera-arias.com/sorozabal/
+96,Riccardo Zandonai,Italy,1883,1944,1913.5,late,1,https://www.opera-arias.com/zandonai/
+97,Franz Schubert,Austria,1797,1828,1812.5,E19,1,https://www.opera-arias.com/schubert/
+98,Heinrich Schütz,Germany,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/schütz/
+99,José Serrano,Spain,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/serrano/
+100,Carlos Gomes,Brasil,1836,1896,1866,L19,2,https://www.opera-arias.com/gomes/
+101,Amadeo Vives,Spain,1871,1932,1901.5,late,1,https://www.opera-arias.com/vives/
+102,Enrique Granados,Spain,1867,1916,1891.5,L19,1,https://www.opera-arias.com/granados/
+103,Stanislaw Moniuszko,Poland,1819,1872,1845.5,E19,1,https://www.opera-arias.com/moniuszko/
+104,Franz von Suppé,Croatia,1819,1895,1857,L19,3,https://www.opera-arias.com/suppé/
+105,Philip Glass,Usa,1937,-,#VALUE!,#VALUE!,1,https://www.opera-arias.com/glass/
+106,Franz von Reznicek,Austria,1860,1945,1902.5,late,1,https://www.opera-arias.com/reznicek/
+107,Theodor Grigoriu,Romania,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/grigoriu/
+108,Antonin Dvorak,Czech,1841,1904,1872.5,L19,2,https://www.opera-arias.com/dvorak/
+109,Eugen de Albert,Schotland/Germany,1864,1932,1898,L19,2,https://www.opera-arias.com/albert/
+110,Leos Janacek,Czech,1854,1928,1891,L19,1,https://www.opera-arias.com/janacek/
+111,Jean Capdevielle,Usa,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/capdevielle/
+112,Etienne Méhul,France,1763,1817,1790,L18,1,https://www.opera-arias.com/méhul/
+113,Robert Schumann,Germany,1810,1856,1833,E19,1,https://www.opera-arias.com/schumann/
+114,Ermanno Wolf-Ferrari,Italy,1876,1948,1912,late,2,https://www.opera-arias.com/wolf-ferrari/
+115,Giambattista Martini,Italy,1706,1784,1745,early,1,https://www.opera-arias.com/martini/
+116,Eduard Künnecke,Germany,1885,1953,1919,late,1,https://www.opera-arias.com/künnecke/
+117,Francisco Barbieri,Spain,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/barbieri/
+118,Karl Millöcker,Austria,1842,1899,1870.5,L19,2,https://www.opera-arias.com/millöcker/
+119,Giuseppe Pietri,Italy,1886,1946,1916,late,1,https://www.opera-arias.com/pietri/
+120,Victor Nessler,France,1841,1890,1865.5,L19,1,https://www.opera-arias.com/nessler/
+121,Giulio Cottrau,Italy,1831,1916,1873.5,L19,1,https://www.opera-arias.com/cottrau/
+122,Antonio Salieri,Italy,1750,1825,1787.5,L18,1,https://www.opera-arias.com/salieri/
+123,Claude-Michel Schönberg,France,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/schönberg/
+124,Henri Rabaud,France,1873,1949,1911,late,1,https://www.opera-arias.com/rabaud/
+125,Hugo Philip Wolf,Austria,1860,1903,1881.5,L19,1,https://www.opera-arias.com/wolf/
+126,Giuseppe Sarti,Italy,1729,1802,1765.5,L18,1,https://www.opera-arias.com/sarti/
+127,Manuel de Falla,Spain,1876,1946,1911,late,1,https://www.opera-arias.com/falla/
+128,Gustave Charpentier,France,1860,1956,1908,late,1,https://www.opera-arias.com/charpentier/
+129,Tommaso Traette,Italy,1727,1779,1753,L18,1,https://www.opera-arias.com/traette/
+130,Dominick Argento,Usa,1927,-,#VALUE!,#VALUE!,0,https://www.opera-arias.com/argento/
+131,Claude Debussy,France,1862,1918,1890,L19,2,https://www.opera-arias.com/debussy/
+132,Alberto Franchetti,Italy,1860,1942,1901,late,1,https://www.opera-arias.com/franchetti/
+133,André Gretry,Belgium,1741,1813,1777,L18,2,https://www.opera-arias.com/gretry/
+134,André Messager,France,1853,1929,1891,L19,1,https://www.opera-arias.com/messager/
+135,Hans Pfitzner,Germany,1869,1949,1909,late,1,https://www.opera-arias.com/pfitzner/
+136,César Franck,Belgium,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/franck/
+137,Paul Lincke,Germany,1866,1946,1906,late,1,https://www.opera-arias.com/lincke/
+138,Heinrich Marschner,Germany,1795,1861,1828,E19,1,https://www.opera-arias.com/marschner/
+139,Robert Planquette,France,1848,1903,1875.5,L19,1,https://www.opera-arias.com/planquette/
+140,Ennio Porrino,Italy,1910,1959,1934.5,late,1,https://www.opera-arias.com/porrino/
+141,Giacomo Carissimi,Italy,1605,1674,1639.5,early,1,https://www.opera-arias.com/carissimi/
+142,Karl von Dittersdorf,Austria,1739,1799,1769,L18,1,https://www.opera-arias.com/dittersdorf/
+143,Edmond Audran,France,1840,1901,1870.5,L19,1,https://www.opera-arias.com/audran/
+144,Giuseppe Gazzaniga,Italy,1743,1818,1780.5,L18,1,https://www.opera-arias.com/gazzaniga/
+145,Paul Dukas,France,1865,1935,1900,late,1,https://www.opera-arias.com/dukas/
+146,Ernest Reyer,France,1823,1909,1866,L19,2,https://www.opera-arias.com/reyer/
+147,Florimond Hervé,France,1825,1892,1858.5,L19,1,https://www.opera-arias.com/hervé/
+148,Hermann Goetz,Germany,1840,1876,1858,L19,1,https://www.opera-arias.com/goetz/
+149,Franz Schreker,Austria,1878,1934,1906,late,1,https://www.opera-arias.com/schreker/
+150,Vicente Martin y Soler,Spain/Russia,1754,1806,1780,L18,1,https://www.opera-arias.com/martin-y-soler/
+151,Alessandro Scarlatti,Italy,1660,1725,1692.5,early,1,https://www.opera-arias.com/scarlatti/
+152,Leo Ascher,Austria,1880,1942,1911,late,1,https://www.opera-arias.com/ascher/
+153,Phyllis Tate,England,1911,1987,1949,late,0,https://www.opera-arias.com/tate/
+154,André Previn,Germany,1929,2019,1974,late,0,https://www.opera-arias.com/andré-previn/
+155,Jerry Bock,USA,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/bock/
+156,Johannes Brahms,Germany,1833,1897,1865,L19,1,https://www.opera-arias.com/brahms/
+157,Alfred Bruneau,France,1857,1934,1895.5,L19,1,https://www.opera-arias.com/bruneau/
+158,Carl Cornelius,n/e,1824,1874,1849,E19,1,https://www.opera-arias.com/cornelius/
+159,Alexander Dargomyrski,Russia,1813,1869,1841,E19,1,https://www.opera-arias.com/dargomyrski/
+160,Paul Hindemith,Germany,1895,1963,1929,late,1,https://www.opera-arias.com/hindemith/
+161,Ernst Hoffmann,Germany,1776,1822,1799,L18,1,https://www.opera-arias.com/hoffmann/
+162,Scott Joplin,Usa,1868,1917,1892.5,L19,1,https://www.opera-arias.com/joplin/
+163,José de Nebra,Spain,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/nebra/
+164,Ernst Neubach,Austria,n/e,n/e,#VALUE!,#VALUE!,1,https://www.opera-arias.com/neubach/
+165,Carl Orff,Germany,1895,1982,1938.5,late,1,https://www.opera-arias.com/orff/
+166,Giovanni Pacini,Italy,1796,1867,1831.5,E19,1,https://www.opera-arias.com/pacini/
+167,Sergei Rachmaninov,Russia,1873,1943,1908,late,1,https://www.opera-arias.com/rachmaninov/
+168,Luigi Ricci,Italy,1805,1859,1832,E19,1,https://www.opera-arias.com/ricci/
+169,Anton Rubinstein,Ukraine,1829,1894,1861.5,L19,1,https://www.opera-arias.com/rubinstein/
+170,Franz Schmidt,Austria,1874,1939,1906.5,late,1,https://www.opera-arias.com/schmidt/
+171,Carl Zeller,Austria,1842,1898,1870,L19,2,https://www.opera-arias.com/zeller/
+172,Thea Musgrave,Scotland,1928,2026,1977,late,0,https://www.opera-arias.com/musgrave/
+173,Niccolò Piccinni,Italy,1728,1800,1764,L18,0,https://www.opera-arias.com/piccinni/
+174,Béla Bartók,Hungary,1881,1945,1913,late,0,https://www.opera-arias.com/bartók/
+175,Emmanuel Chabrier,France,1841,1894,1867.5,L19,0,https://www.opera-arias.com/chabrier/
+176,César Cui,France,1835,1918,1876.5,L19,0,https://www.opera-arias.com/cui/
+177,Marc Antoine Charpentier,France,1643,1704,1673.5,early,0,https://www.opera-arias.com/charpentier-marc/
+178,Michael William Balfe,Ireland,1808,1870,1839,E19,0,https://www.opera-arias.com/balfe/
+179,Luigi Dallapiccola,Italy,1904,1975,1939.5,late,0,https://www.opera-arias.com/dallapiccola/
+180,Franz Schubert,Austria,1797,1828,1812.5,E19,0,https://www.opera-arias.com/schubert/
+181,Jacopo Peri,Italy,1561,1633,1597,early,0,https://www.opera-arias.com/peri/
+182,Carlo Evasio Soliva,Switzerland,1791,1853,1822,E19,0,https://www.opera-arias.com/soliva/
+183,Dmitri Shostakovich,Russian,1906,1975,1940.5,late,0,https://www.opera-arias.com/shostakovich/
+184,György Ligeti,Hungary,1923,2006,1964.5,late,0,https://www.opera-arias.com/ligeti/
+185,John Blow,England,1649,1708,1678.5,early,0,https://www.opera-arias.com/blow/
+186,Emilio de Cavalieri,Italy,1550,1602,1576,early,0,https://www.opera-arias.com/cavalieri/
+187,Antonio Sacchini,Italy,1730,1786,1758,L18,0,https://www.opera-arias.com/sacchini/
+188,William Walton,England,1902,1983,1942.5,late,1,https://www.opera-arias.com/walton/
+189,Arthur Honegger,Switzerland,1892,1955,1923.5,late,1,https://www.opera-arias.com/honegger/
+190,Richard Heuberger,Austria,1850,1914,1882,L19,1,https://www.opera-arias.com/heuberger/
+191,Leon Jessel,Germany,1871,1942,1906.5,late,1,https://www.opera-arias.com/jessel/
