@@ -1,4 +1,4 @@
-LINK=C:\Users\chris\OneDrive\Desktop\repos\OperaGame\data\operas.xlsx
+LINK=C:\Users\chris\OneDrive\Desktop\repos\OperaGame\data\gold\operas.xlsx
 
 [all] = "1-{ (SUIT)}"
 [eraOne] = LABELRANGE([period],  "L18")
@@ -47,9 +47,6 @@ RECTANGLE=,{7/20}%,{12407/347}%,{100/1}%,{20/1}%,#8D4E85
 TEXT=,[SUIT],{49/100}%,{12912/347}%,{100/1}%,{6939/347}%
 ENDIF
 
-SAVE = [eraOne], "images/operas/era1/era1-{§}.png"
-SAVE = [eraTwo], "images/operas/era2/era2-{§}.png"
-SAVE = [eraThree], "images/operas/era3/era3-{§}.png"
-SAVE = [eraOneCardBack],"images/operas/era1/back.png"
-SAVE = [eraTwoCardBack],"images/operas/era2/back.png"
-SAVE = [eraThreeCardBack],"images/operas/era3/back.png"
+SAVE = [eraOne], "../deploy/images/operas/era1/era1-{§}.png"
+SAVE = [eraTwo], "../deploy/images/operas/era2/era2-{§}.png"
+SAVE = [eraThree], "../deploy/images/operas/era3/era3-{§}.png"

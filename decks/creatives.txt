@@ -85,9 +85,9 @@ IF = [egoRight] = 1
 ENDIF
 
 ;DISPLAY = "era1.png",,,10,[eraOne]
-SAVE = [eraOne], "images/creatives/era1/era1-{§}.png"
-SAVE = [eraTwo], "images/creatives/era2/era2-{§}.png"
-SAVE = [eraThree], "images/creatives/era3/era3-{§}.png"
+SAVE = [eraOne], "../deploy/images/creatives/era1/era1-{§}.png"
+SAVE = [eraTwo], "../deploy/images/creatives/era2/era2-{§}.png"
+SAVE = [eraThree], "../deploy/images/creatives/era3/era3-{§}.png"
 
 ;DISPLAY = "era2.png",,,10,[eraTwo]
 ;DISPLAY = "era3.png",,,10,[eraThree]
