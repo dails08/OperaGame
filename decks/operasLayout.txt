@@ -20,14 +20,13 @@ FONT=Arial,32,FT,#000000
 TEXT="1-{(VP)}",[VP],0%,0%,{253/15}%,{6867/347}%
 TEXT="1-{(DIFFICULTY)}",[DIFFICULTY],{12289/300}%,0%,{2801/150}%,{6867/347}%
 TEXT="1-{(IMPACT)}",[IMPACT],{2131/25}%,{180/347}%,{753/50}%,{6867/347}%
-
-HTMLFONT=default,Arial,32,FT,#000000
-HTMLTEXT="1-{(title)}",[title],{-3/10}%,{6144/347}%,{59999/600}%,{10482/347}%,#000000, 0,,100,default,
-
+HTMLFONT=operaTitle,Arial,32,F,#000000,CENTER
+HTMLMARGINS=operaTitle,0,0,0,0,center
+HTMLTEXT="1-{(title)}",[title],{-3/10}%,{6144/347}%,{59999/600}%,{10482/347}%,#000000,0,BFJ,100,operaTitle
 TEXT="1-{(LANGUAGE)}",[LANGUAGE],{271/-300}%,{17169/347}%,{59999/600}%,{6867/347}%,CENTER,CENTER
 RECTANGLE=,{16987/600}%,{29458/347}%,{25301/600}%,{7048/347}%,#000000,EMPTY,0.05
 RECTANGLE=,{9397/-600}%,{29458/347}%,{25301/600}%,{7048/347}%,#000000,EMPTY,0.05
-RECTANGLE=,{7289/100}%,{29278/347}%,{25301/600}%,{7048/347}%,#000000,EMPTY,0.05
+RECTANGLE=,{7289/100}%,{29458/347}%,{25301/600}%,{7048/347}%,#000000,EMPTY,0.05
 ENDVISUAL
 FONT=Arial,32,TF,#FFFFFF
 IF=[SUIT] = mythology
@@ -47,6 +46,6 @@ RECTANGLE=,{7/20}%,{12407/347}%,{100/1}%,{20/1}%,#8D4E85
 TEXT=,[SUIT],{49/100}%,{12912/347}%,{100/1}%,{6939/347}%
 ENDIF
 
-SAVE = [eraOne], "../deploy/images/operas/era1/era1-{§}.png"
-SAVE = [eraTwo], "../deploy/images/operas/era2/era2-{§}.png"
-SAVE = [eraThree], "../deploy/images/operas/era3/era3-{§}.png"
+;SAVE = [eraOne], "../deploy/images/operas/era1/era1-{§}.png"
+;SAVE = [eraTwo], "../deploy/images/operas/era2/era2-{§}.png"
+;SAVE = [eraThree], "../deploy/images/operas/era3/era3-{§}.png"

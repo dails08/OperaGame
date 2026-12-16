@@ -26,7 +26,7 @@ def main():
     parser.add_argument("-e", "--environment", help="main, dev, or feature. Defaults to feature.")
     parser.add_argument("-i", "--id", help="Build Id. Defaults to yyyy-mm-dd_HHmm timestamp.")
     parser.add_argument("-b", "--base", help="Base folder. Defaults to project base folder.")
-    parser.add_argument("-u", "--build", help="Build folder. Defaults to project base folder")
+    parser.add_argument("-u", "--build", help="Build folder. Defaults to deploy.")
     parser.add_argument("-o", "--output", help="output path. Defaults to TTS saved objects folder.")
     parser.add_argument("-d", "--deck", help="Build the decks with nanDeck. Defaults to true.")
 
@@ -38,7 +38,7 @@ def main():
 
     bucket_name = "operagame"
     base_folder = args.base if args.base else Path(__file__).resolve().parents[1]
-    build_folder = args.base if args.base else base_folder
+    build_folder = args.base if args.base else base_folder / "deploy"
     environment = args.environment if args.environment else "feature"
     build_id = args.id if args.id else create_ts_string()
     deck_render = bool(args.deck) if args.deck else True
@@ -52,16 +52,19 @@ def main():
 
     if deck_render:
         
-        
-        logger.info("Deleting local")
-        try:        
-            if "images" in os.listdir(build_folder / "decks"):
-                shutil.rmtree(build_folder / "decks" / "images" )
-            if "images" in os.listdir(build_folder / "boards"):
-                shutil.rmtree(build_folder / "boards" )
-        except Exception as e:
-            logger.error(e)
+        if "decks" in os.listdir(build_folder) or "boards" in os.listdir(build_folder):
+            logger.error("Delete previous build. I'd do it, but Windows complains.")
             sys.exit(1)
+                
+        # logger.info("Deleting local")
+        # try:        
+        #     if "images" in os.listdir(build_folder / "decks"):
+        #         shutil.rmtree(build_folder / "decks" / "images" )
+        #     if "images" in os.listdir(build_folder / "boards"):
+        #         shutil.rmtree(build_folder / "boards" )
+        # except Exception as e:
+        #     logger.error(e)
+        #     sys.exit(1)
         logger.info("Making folders")
         os.makedirs(build_folder / "decks" / "images" / "creatives" / "era1", exist_ok=True)
         os.makedirs(build_folder / "decks" / "images" / "creatives" / "era2", exist_ok=True)
